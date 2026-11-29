@@ -1,43 +1,43 @@
 {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "groups": [
         {
-            "name": "CORDS AND STRINGS",
+            "name": "Can Precede BOOK",
             "words": [
-                "LACE",
-                "ROPE",
-                "TWINE",
-                "YARN"
+                "HAND",
+                "MATCH",
+                "NOTE",
+                "YEAR"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "___BOARD COMPOUNDS",
+            "name": "Styles of Dance",
             "words": [
-                "DASH",
-                "KEY",
-                "STORY",
-                "SURF"
+                "FOXTROT",
+                "SALSA",
+                "SWING",
+                "TAP"
             ],
             "className": "group-green"
         },
         {
-            "name": "CAN FOLLOW UNDER___",
+            "name": "Can Follow SAND",
             "words": [
-                "CUT",
-                "LINE",
-                "SCORE",
-                "TAKE"
+                "BOX",
+                "CASTLE",
+                "DOLLAR",
+                "MAN"
             ],
             "className": "group-blue"
         },
         {
-            "name": "WORDS WITH A SILENT FIRST LETTER",
+            "name": "Can Precede STONE",
             "words": [
-                "GNOME",
-                "KNIGHT",
-                "WRITE",
-                "WRIST"
+                "CAP",
+                "FIRE",
+                "MILE",
+                "TOUCH"
             ],
             "className": "group-purple"
         }
