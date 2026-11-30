@@ -1,43 +1,43 @@
 {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "groups": [
         {
-            "name": "Can Precede BOOK",
+            "name": "___ TIE",
             "words": [
-                "HAND",
-                "MATCH",
-                "NOTE",
-                "YEAR"
+                "BOW",
+                "BOLO",
+                "NECK",
+                "ZIP"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "Styles of Dance",
+            "name": "___ KEYS",
             "words": [
-                "FOXTROT",
-                "SALSA",
-                "SWING",
-                "TAP"
+                "FLORIDA",
+                "PIANO",
+                "COMPUTER",
+                "MAP"
             ],
             "className": "group-green"
         },
         {
-            "name": "Can Follow SAND",
+            "name": "___ BALL",
             "words": [
-                "BOX",
-                "CASTLE",
-                "DOLLAR",
-                "MAN"
+                "FIRE",
+                "EYE",
+                "CANNON",
+                "BUTTER"
             ],
             "className": "group-blue"
         },
         {
-            "name": "Can Precede STONE",
+            "name": "DOOR ___",
             "words": [
-                "CAP",
-                "FIRE",
-                "MILE",
-                "TOUCH"
+                "MAT",
+                "BELL",
+                "STOP",
+                "PRIZE"
             ],
             "className": "group-purple"
         }
