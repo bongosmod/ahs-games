@@ -1,43 +1,43 @@
 {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "groups": [
         {
-            "name": "___ TIE",
+            "name": "HEADWEAR STYLES",
             "words": [
-                "BOW",
-                "BOLO",
-                "NECK",
-                "ZIP"
+                "BERET",
+                "BOWLER",
+                "FEDORA",
+                "PANAMA"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "___ KEYS",
+            "name": "CAN PRECEDE BOARD",
             "words": [
-                "FLORIDA",
-                "PIANO",
-                "COMPUTER",
-                "MAP"
+                "DASH",
+                "KEY",
+                "SCORE",
+                "SKATE"
             ],
             "className": "group-green"
         },
         {
-            "name": "___ BALL",
+            "name": "FICTIONAL DETECTIVES",
             "words": [
-                "FIRE",
-                "EYE",
-                "CANNON",
-                "BUTTER"
+                "COLUMBO",
+                "HOLMES",
+                "MARPLE",
+                "POIROT"
             ],
             "className": "group-blue"
         },
         {
-            "name": "DOOR ___",
+            "name": "CAN FOLLOW BUTTER",
             "words": [
-                "MAT",
-                "BELL",
-                "STOP",
-                "PRIZE"
+                "CUP",
+                "FLY",
+                "MILK",
+                "SCOTCH"
             ],
             "className": "group-purple"
         }
