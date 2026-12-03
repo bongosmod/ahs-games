@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "groups": [
         {
-            "name": "HEADWEAR STYLES",
+            "name": "DANCE STYLES",
             "words": [
-                "BERET",
-                "BOWLER",
-                "FEDORA",
-                "PANAMA"
+                "BALLET",
+                "SALSA",
+                "TANGO",
+                "TAP"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "CAN PRECEDE BOARD",
+            "name": "POKER TERMS",
             "words": [
-                "DASH",
-                "KEY",
-                "SCORE",
-                "SKATE"
+                "BLUFF",
+                "DEAL",
+                "FLOP",
+                "RIVER"
             ],
             "className": "group-green"
         },
         {
-            "name": "FICTIONAL DETECTIVES",
+            "name": "TYPES OF BEANS",
             "words": [
-                "COLUMBO",
-                "HOLMES",
-                "MARPLE",
-                "POIROT"
+                "KIDNEY",
+                "LIMA",
+                "NAVY",
+                "PINTO"
             ],
             "className": "group-blue"
         },
         {
-            "name": "CAN FOLLOW BUTTER",
+            "name": "___BOARD",
             "words": [
-                "CUP",
-                "FLY",
-                "MILK",
-                "SCOTCH"
+                "DASH",
+                "KEY",
+                "SKATE",
+                "SURF"
             ],
             "className": "group-purple"
         }
