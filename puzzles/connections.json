@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "groups": [
         {
-            "name": "DANCE STYLES",
+            "name": "POKER ACTIONS",
             "words": [
-                "BALLET",
-                "SALSA",
-                "TANGO",
-                "TAP"
+                "CALL",
+                "CHECK",
+                "FOLD",
+                "RAISE"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "POKER TERMS",
+            "name": "WORDS BEFORE \u201cBOARD\u201d",
             "words": [
-                "BLUFF",
-                "DEAL",
-                "FLOP",
-                "RIVER"
+                "DASH",
+                "KEY",
+                "STORY",
+                "SURF"
             ],
             "className": "group-green"
         },
         {
-            "name": "TYPES OF BEANS",
+            "name": "WORDS BEFORE \u201cBELL\u201d",
             "words": [
-                "KIDNEY",
-                "LIMA",
-                "NAVY",
-                "PINTO"
+                "BLUE",
+                "COW",
+                "DOOR",
+                "DUMB"
             ],
             "className": "group-blue"
         },
         {
-            "name": "___BOARD",
+            "name": "APPLE VARIETIES",
             "words": [
-                "DASH",
-                "KEY",
-                "SKATE",
-                "SURF"
+                "FUJI",
+                "GALA",
+                "HONEYCRISP",
+                "MACINTOSH"
             ],
             "className": "group-purple"
         }
