@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "groups": [
         {
-            "name": "POKER ACTIONS",
+            "name": "WORDS WITH A SILENT K",
             "words": [
-                "CALL",
-                "CHECK",
-                "FOLD",
-                "RAISE"
+                "KNIFE",
+                "KNEE",
+                "KNIGHT",
+                "KNOW"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "WORDS BEFORE \u201cBOARD\u201d",
+            "name": "___BALL",
             "words": [
-                "DASH",
-                "KEY",
-                "STORY",
-                "SURF"
+                "BASKET",
+                "FOOT",
+                "BASE",
+                "VOLLEY"
             ],
             "className": "group-green"
         },
         {
-            "name": "WORDS BEFORE \u201cBELL\u201d",
+            "name": "___HOUSE",
             "words": [
-                "BLUE",
-                "COW",
-                "DOOR",
-                "DUMB"
+                "LIGHT",
+                "FARM",
+                "WARE",
+                "DOLL"
             ],
             "className": "group-blue"
         },
         {
-            "name": "APPLE VARIETIES",
+            "name": "PAPER___",
             "words": [
-                "FUJI",
-                "GALA",
-                "HONEYCRISP",
-                "MACINTOSH"
+                "CLIP",
+                "BACK",
+                "WEIGHT",
+                "WORK"
             ],
             "className": "group-purple"
         }
