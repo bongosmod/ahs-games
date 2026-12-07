@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "groups": [
         {
-            "name": "THINGS THAT CAN BE BROKEN",
+            "name": "KINDS OF TRAPS",
             "words": [
-                "HEART",
-                "PROMISE",
-                "RECORD",
-                "SILENCE"
+                "BOOBY",
+                "BEAR",
+                "MOUSE",
+                "SPEED"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "WORDS THAT CAN PRECEDE BOARD",
+            "name": "ADD CAR TO THE FRONT",
             "words": [
-                "DASH",
-                "SKATE",
-                "SURF",
-                "STORY"
+                "PET",
+                "TON",
+                "GO",
+                "PORT"
             ],
             "className": "group-green"
         },
         {
-            "name": "WORDS WITH A SILENT K",
+            "name": "WORDS THAT CAN PRECEDE STONE",
             "words": [
-                "KNIFE",
-                "KNEE",
-                "KNIGHT",
-                "KNOT"
+                "CAP",
+                "MILE",
+                "TOUCH",
+                "BRIM"
             ],
             "className": "group-blue"
         },
         {
-            "name": "WORDS THAT CAN PRECEDE TRAP",
+            "name": "LADY ___",
             "words": [
-                "BEAR",
-                "SPEED",
-                "SAND",
-                "TOURIST"
+                "BIRD",
+                "FINGER",
+                "GAGA",
+                "LUCK"
             ],
             "className": "group-purple"
         }
