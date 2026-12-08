@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "groups": [
         {
-            "name": "KINDS OF TRAPS",
+            "name": "DANCES",
             "words": [
-                "BOOBY",
-                "BEAR",
-                "MOUSE",
-                "SPEED"
+                "BALLET",
+                "TANGO",
+                "SALSA",
+                "SWING"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "ADD CAR TO THE FRONT",
+            "name": "PLANETS",
             "words": [
-                "PET",
-                "TON",
-                "GO",
-                "PORT"
+                "MERCURY",
+                "VENUS",
+                "MARS",
+                "JUPITER"
             ],
             "className": "group-green"
         },
         {
-            "name": "WORDS THAT CAN PRECEDE STONE",
+            "name": "ADD S TO THE FRONT",
             "words": [
-                "CAP",
-                "MILE",
-                "TOUCH",
-                "BRIM"
+                "LIP",
+                "LOT",
+                "TART",
+                "PARE"
             ],
             "className": "group-blue"
         },
         {
-            "name": "LADY ___",
+            "name": "___STONE",
             "words": [
-                "BIRD",
-                "FINGER",
-                "GAGA",
-                "LUCK"
+                "KEY",
+                "LIME",
+                "TOUCH",
+                "MILE"
             ],
             "className": "group-purple"
         }
