@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "groups": [
         {
             "name": "DANCES",
             "words": [
-                "BALLET",
                 "TANGO",
                 "SALSA",
+                "WALTZ",
                 "SWING"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "PLANETS",
+            "name": "___ BOARD",
             "words": [
-                "MERCURY",
-                "VENUS",
-                "MARS",
-                "JUPITER"
+                "DASH",
+                "CHESS",
+                "SURF",
+                "SKATE"
             ],
             "className": "group-green"
         },
         {
-            "name": "ADD S TO THE FRONT",
+            "name": "WORDS WITH SILENT FIRST LETTERS",
             "words": [
-                "LIP",
-                "LOT",
-                "TART",
-                "PARE"
+                "KNIGHT",
+                "GNOME",
+                "PSALM",
+                "WRIST"
             ],
             "className": "group-blue"
         },
         {
-            "name": "___STONE",
+            "name": "APPLE VARIETIES",
             "words": [
-                "KEY",
-                "LIME",
-                "TOUCH",
-                "MILE"
+                "GALA",
+                "FUJI",
+                "HONEYCRISP",
+                "MCINTOSH"
             ],
             "className": "group-purple"
         }
