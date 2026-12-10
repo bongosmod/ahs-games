@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "groups": [
         {
-            "name": "DANCES",
+            "name": "WORDS THAT CAN PRECEDE \u201cCAKE\u201d",
             "words": [
-                "TANGO",
-                "SALSA",
-                "WALTZ",
-                "SWING"
+                "CHEESE",
+                "CUP",
+                "PAN",
+                "POUND"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "___ BOARD",
+            "name": "WORDS THAT CAN PRECEDE OR FOLLOW \u201cJACK\u201d",
             "words": [
-                "DASH",
-                "CHESS",
-                "SURF",
-                "SKATE"
+                "APPLE",
+                "BLACK",
+                "UNION",
+                "LUMBER"
             ],
             "className": "group-green"
         },
         {
-            "name": "WORDS WITH SILENT FIRST LETTERS",
+            "name": "MONOPOLY BOARD SPACES",
             "words": [
-                "KNIGHT",
-                "GNOME",
-                "PSALM",
-                "WRIST"
+                "BOARDWALK",
+                "JAIL",
+                "CHANCE",
+                "ELECTRIC"
             ],
             "className": "group-blue"
         },
         {
-            "name": "APPLE VARIETIES",
+            "name": "FIRST NAMES OF JAMES BOND ACTORS",
             "words": [
-                "GALA",
-                "FUJI",
-                "HONEYCRISP",
-                "MCINTOSH"
+                "SEAN",
+                "ROGER",
+                "PIERCE",
+                "DANIEL"
             ],
             "className": "group-purple"
         }
