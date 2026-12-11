@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "groups": [
         {
-            "name": "WORDS THAT CAN PRECEDE \u201cCAKE\u201d",
+            "name": "THINGS THAT CAN BE CRACKED",
             "words": [
-                "CHEESE",
-                "CUP",
-                "PAN",
-                "POUND"
+                "CODE",
+                "EGG",
+                "JOKE",
+                "SAFE"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "WORDS THAT CAN PRECEDE OR FOLLOW \u201cJACK\u201d",
+            "name": "COURTROOM TERMS",
             "words": [
-                "APPLE",
-                "BLACK",
-                "UNION",
-                "LUMBER"
+                "BAR",
+                "BENCH",
+                "JUDGE",
+                "JURY"
             ],
             "className": "group-green"
         },
         {
-            "name": "MONOPOLY BOARD SPACES",
+            "name": "WORDS WITH A SILENT FIRST LETTER",
             "words": [
-                "BOARDWALK",
-                "JAIL",
-                "CHANCE",
-                "ELECTRIC"
+                "GNOME",
+                "KNIFE",
+                "PSALM",
+                "WRECK"
             ],
             "className": "group-blue"
         },
         {
-            "name": "FIRST NAMES OF JAMES BOND ACTORS",
+            "name": "___BERRY COMPOUNDS",
             "words": [
-                "SEAN",
-                "ROGER",
-                "PIERCE",
-                "DANIEL"
+                "BLACK",
+                "ELDER",
+                "GOOSE",
+                "STRAW"
             ],
             "className": "group-purple"
         }
