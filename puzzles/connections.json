@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "groups": [
         {
-            "name": "THINGS THAT CAN BE CRACKED",
+            "name": "SUITS IN A STANDARD DECK",
             "words": [
-                "CODE",
-                "EGG",
-                "JOKE",
-                "SAFE"
+                "CLUB",
+                "DIAMOND",
+                "HEART",
+                "SPADE"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "COURTROOM TERMS",
+            "name": "THINGS YOU CAN CRACK",
             "words": [
-                "BAR",
-                "BENCH",
-                "JUDGE",
-                "JURY"
+                "CODE",
+                "EGG",
+                "JOKE",
+                "WHIP"
             ],
             "className": "group-green"
         },
         {
             "name": "WORDS WITH A SILENT FIRST LETTER",
             "words": [
-                "GNOME",
-                "KNIFE",
-                "PSALM",
-                "WRECK"
+                "HONEST",
+                "HOUR",
+                "KNIGHT",
+                "WRIST"
             ],
             "className": "group-blue"
         },
         {
-            "name": "___BERRY COMPOUNDS",
+            "name": "CAN FOLLOW \"UNDER\"",
             "words": [
-                "BLACK",
-                "ELDER",
-                "GOOSE",
-                "STRAW"
+                "GROUND",
+                "SCORE",
+                "STAND",
+                "WORLD"
             ],
             "className": "group-purple"
         }
