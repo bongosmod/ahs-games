@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "groups": [
         {
-            "name": "SUITS IN A STANDARD DECK",
+            "name": "Can Precede HOUSE",
             "words": [
-                "CLUB",
-                "DIAMOND",
-                "HEART",
-                "SPADE"
+                "LIGHT",
+                "GREEN",
+                "COURT",
+                "WARE"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "THINGS YOU CAN CRACK",
+            "name": "Can Precede STONE",
             "words": [
-                "CODE",
-                "EGG",
-                "JOKE",
-                "WHIP"
+                "MILE",
+                "TOUCH",
+                "CORNER",
+                "TOMB"
             ],
             "className": "group-green"
         },
         {
-            "name": "WORDS WITH A SILENT FIRST LETTER",
+            "name": "Can Precede BALL",
             "words": [
-                "HONEST",
-                "HOUR",
-                "KNIGHT",
-                "WRIST"
+                "BASKET",
+                "FOOT",
+                "BASE",
+                "SNOW"
             ],
             "className": "group-blue"
         },
         {
-            "name": "CAN FOLLOW \"UNDER\"",
+            "name": "Can Precede BOARD",
             "words": [
-                "GROUND",
-                "SCORE",
-                "STAND",
-                "WORLD"
+                "SKATE",
+                "SURF",
+                "DART",
+                "KEY"
             ],
             "className": "group-purple"
         }
