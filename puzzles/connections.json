@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "groups": [
         {
-            "name": "Can Precede HOUSE",
+            "name": "KINDS OF BEANS",
             "words": [
-                "LIGHT",
-                "GREEN",
-                "COURT",
-                "WARE"
+                "KIDNEY",
+                "LIMA",
+                "PINTO",
+                "STRING"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "Can Precede STONE",
+            "name": "WORDS THAT FOLLOW UNDER",
             "words": [
-                "MILE",
-                "TOUCH",
-                "CORNER",
-                "TOMB"
+                "COVER",
+                "GROUND",
+                "SCORE",
+                "WEAR"
             ],
             "className": "group-green"
         },
         {
-            "name": "Can Precede BALL",
+            "name": "KINDS OF CAKE",
             "words": [
-                "BASKET",
-                "FOOT",
-                "BASE",
-                "SNOW"
+                "CHEESE",
+                "COFFEE",
+                "POUND",
+                "SPONGE"
             ],
             "className": "group-blue"
         },
         {
-            "name": "Can Precede BOARD",
+            "name": "WORDS THAT CAN PRECEDE BALL",
             "words": [
-                "SKATE",
-                "SURF",
-                "DART",
-                "KEY"
+                "CANNON",
+                "EYE",
+                "MEAT",
+                "SNOW"
             ],
             "className": "group-purple"
         }
