@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "groups": [
         {
-            "name": "___ BOARD",
+            "name": "THINGS THAT CAN BE CRACKED",
             "words": [
-                "SKATE",
-                "SURF",
-                "CHESS",
-                "BULLETIN"
+                "CODE",
+                "EGG",
+                "JOKE",
+                "SAFE"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "___ BEAN",
+            "name": "CAN FOLLOW NIGHT",
             "words": [
-                "KIDNEY",
-                "LIMA",
-                "JELLY",
-                "COFFEE"
+                "MARE",
+                "CLUB",
+                "GOWN",
+                "FALL"
             ],
             "className": "group-green"
         },
         {
-            "name": "PAPER ___",
+            "name": "BEGIN WITH A SILENT LETTER",
             "words": [
-                "CLIP",
-                "CUT",
-                "TIGER",
-                "MOON"
+                "KNIGHT",
+                "GNOME",
+                "PSALM",
+                "WRIST"
             ],
             "className": "group-blue"
         },
         {
-            "name": "___ BALL",
+            "name": "CAN FOLLOW STRAW",
             "words": [
-                "CANNON",
-                "CRYSTAL",
-                "WRECKING",
-                "DODGE"
+                "BERRY",
+                "HAT",
+                "MAN",
+                "POLL"
             ],
             "className": "group-purple"
         }
