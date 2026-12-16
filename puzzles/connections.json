@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "groups": [
         {
-            "name": "KINDS OF BEANS",
+            "name": "___ BOARD",
             "words": [
-                "KIDNEY",
-                "LIMA",
-                "PINTO",
-                "STRING"
+                "SKATE",
+                "SURF",
+                "CHESS",
+                "BULLETIN"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "WORDS THAT FOLLOW UNDER",
+            "name": "___ BEAN",
             "words": [
-                "COVER",
-                "GROUND",
-                "SCORE",
-                "WEAR"
+                "KIDNEY",
+                "LIMA",
+                "JELLY",
+                "COFFEE"
             ],
             "className": "group-green"
         },
         {
-            "name": "KINDS OF CAKE",
+            "name": "PAPER ___",
             "words": [
-                "CHEESE",
-                "COFFEE",
-                "POUND",
-                "SPONGE"
+                "CLIP",
+                "CUT",
+                "TIGER",
+                "MOON"
             ],
             "className": "group-blue"
         },
         {
-            "name": "WORDS THAT CAN PRECEDE BALL",
+            "name": "___ BALL",
             "words": [
                 "CANNON",
-                "EYE",
-                "MEAT",
-                "SNOW"
+                "CRYSTAL",
+                "WRECKING",
+                "DODGE"
             ],
             "className": "group-purple"
         }
