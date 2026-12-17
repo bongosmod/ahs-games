@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "groups": [
         {
-            "name": "THINGS THAT CAN BE CRACKED",
+            "name": "CAN FOLLOW GRAND",
             "words": [
-                "CODE",
-                "EGG",
-                "JOKE",
-                "SAFE"
+                "CANYON",
+                "PIANO",
+                "SLAM",
+                "STAND"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "CAN FOLLOW NIGHT",
+            "name": "DANCES",
             "words": [
-                "MARE",
-                "CLUB",
-                "GOWN",
-                "FALL"
+                "BALLET",
+                "SALSA",
+                "SWING",
+                "TANGO"
             ],
             "className": "group-green"
         },
         {
-            "name": "BEGIN WITH A SILENT LETTER",
+            "name": "CAN FOLLOW CROSS",
             "words": [
-                "KNIGHT",
-                "GNOME",
-                "PSALM",
-                "WRIST"
+                "FIRE",
+                "HAIR",
+                "ROAD",
+                "WALK"
             ],
             "className": "group-blue"
         },
         {
-            "name": "CAN FOLLOW STRAW",
+            "name": "WORDS WITH A SILENT FIRST LETTER",
             "words": [
-                "BERRY",
-                "HAT",
-                "MAN",
-                "POLL"
+                "GNOME",
+                "KNIFE",
+                "PSALM",
+                "WRIST"
             ],
             "className": "group-purple"
         }
