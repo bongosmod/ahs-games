@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "groups": [
         {
-            "name": "CAN FOLLOW GRAND",
+            "name": "PLAYING-CARD RANKS",
             "words": [
-                "CANYON",
-                "PIANO",
-                "SLAM",
-                "STAND"
+                "ACE",
+                "KING",
+                "QUEEN",
+                "JACK"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "DANCES",
+            "name": "COURTROOM FIGURES",
             "words": [
-                "BALLET",
-                "SALSA",
-                "SWING",
-                "TANGO"
+                "JUDGE",
+                "JUROR",
+                "BAILIFF",
+                "WITNESS"
             ],
             "className": "group-green"
         },
         {
-            "name": "CAN FOLLOW CROSS",
+            "name": "CAN PRECEDE WALK",
             "words": [
-                "FIRE",
-                "HAIR",
-                "ROAD",
-                "WALK"
+                "MOON",
+                "CAKE",
+                "SLEEP",
+                "CAT"
             ],
             "className": "group-blue"
         },
         {
-            "name": "WORDS WITH A SILENT FIRST LETTER",
+            "name": "CAN FOLLOW BRAIN",
             "words": [
-                "GNOME",
-                "KNIFE",
-                "PSALM",
-                "WRIST"
+                "STORM",
+                "WASH",
+                "CHILD",
+                "TEASER"
             ],
             "className": "group-purple"
         }
