@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "groups": [
         {
-            "name": "PLAYING-CARD RANKS",
+            "name": "CHESS PIECES (WITHOUT PAWNS)",
             "words": [
-                "ACE",
+                "BISHOP",
                 "KING",
                 "QUEEN",
-                "JACK"
+                "ROOK"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "COURTROOM FIGURES",
+            "name": "___BALL SPORTS",
             "words": [
-                "JUDGE",
-                "JUROR",
-                "BAILIFF",
-                "WITNESS"
+                "BASE",
+                "BASKET",
+                "FOOT",
+                "VOLLEY"
             ],
             "className": "group-green"
         },
         {
-            "name": "CAN PRECEDE WALK",
+            "name": "SHERLOCK HOLMES ASSOCIATIONS",
             "words": [
-                "MOON",
-                "CAKE",
-                "SLEEP",
-                "CAT"
+                "BAKER",
+                "WATSON",
+                "MORIARTY",
+                "VIOLIN"
             ],
             "className": "group-blue"
         },
         {
-            "name": "CAN FOLLOW BRAIN",
+            "name": "WORDS WITH A SILENT FIRST LETTER",
             "words": [
-                "STORM",
-                "WASH",
-                "CHILD",
-                "TEASER"
+                "KNIFE",
+                "KNEE",
+                "WRIST",
+                "GNOME"
             ],
             "className": "group-purple"
         }
