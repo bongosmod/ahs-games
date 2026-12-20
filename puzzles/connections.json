@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "groups": [
         {
-            "name": "CHESS PIECES (WITHOUT PAWNS)",
+            "name": "Can precede HOUSE",
             "words": [
-                "BISHOP",
-                "KING",
-                "QUEEN",
-                "ROOK"
+                "GREEN",
+                "LIGHT",
+                "COURT",
+                "POWER"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "___BALL SPORTS",
+            "name": "Can precede FLY",
             "words": [
-                "BASE",
-                "BASKET",
-                "FOOT",
-                "VOLLEY"
+                "BUTTER",
+                "DRAGON",
+                "HORSE",
+                "MAY"
             ],
             "className": "group-green"
         },
         {
-            "name": "SHERLOCK HOLMES ASSOCIATIONS",
+            "name": "Can precede DROP",
             "words": [
-                "BAKER",
-                "WATSON",
-                "MORIARTY",
-                "VIOLIN"
+                "RAIN",
+                "GUM",
+                "MIC",
+                "JAW"
             ],
             "className": "group-blue"
         },
         {
-            "name": "WORDS WITH A SILENT FIRST LETTER",
+            "name": "Can precede BALL",
             "words": [
-                "KNIFE",
-                "KNEE",
-                "WRIST",
-                "GNOME"
+                "BASE",
+                "BASKET",
+                "FOOT",
+                "EYE"
             ],
             "className": "group-purple"
         }
