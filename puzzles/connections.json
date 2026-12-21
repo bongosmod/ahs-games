@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "groups": [
         {
-            "name": "Can precede HOUSE",
+            "name": "THINGS THAT CAN BE CRACKED",
             "words": [
-                "GREEN",
-                "LIGHT",
-                "COURT",
-                "POWER"
+                "CODE",
+                "EGG",
+                "JOKE",
+                "SAFE"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "Can precede FLY",
+            "name": "CAN FOLLOW LIGHT",
             "words": [
-                "BUTTER",
-                "DRAGON",
-                "HORSE",
-                "MAY"
+                "BULB",
+                "HOUSE",
+                "SWITCH",
+                "YEAR"
             ],
             "className": "group-green"
         },
         {
-            "name": "Can precede DROP",
+            "name": "CAN FOLLOW BLACK",
             "words": [
-                "RAIN",
-                "GUM",
-                "MIC",
-                "JAW"
+                "BERRY",
+                "BIRD",
+                "JACK",
+                "SMITH"
             ],
             "className": "group-blue"
         },
         {
-            "name": "Can precede BALL",
+            "name": "___ OPENER",
             "words": [
-                "BASE",
-                "BASKET",
-                "FOOT",
-                "EYE"
+                "BOTTLE",
+                "CAN",
+                "DOOR",
+                "LETTER"
             ],
             "className": "group-purple"
         }
