@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "groups": [
         {
-            "name": "THINGS THAT CAN BE CRACKED",
+            "name": "PLAYING-CARD RANKS",
             "words": [
-                "CODE",
-                "EGG",
-                "JOKE",
-                "SAFE"
+                "ACE",
+                "JACK",
+                "KING",
+                "QUEEN"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "CAN FOLLOW LIGHT",
+            "name": "THINGS YOU CAN CRACK",
             "words": [
-                "BULB",
-                "HOUSE",
-                "SWITCH",
-                "YEAR"
+                "JOKE",
+                "EGG",
+                "CODE",
+                "SAFE"
             ],
             "className": "group-green"
         },
         {
-            "name": "CAN FOLLOW BLACK",
+            "name": "WORDS FORMED WITH UNDER",
             "words": [
-                "BERRY",
-                "BIRD",
-                "JACK",
-                "SMITH"
+                "MINE",
+                "STAND",
+                "WEAR",
+                "SCORE"
             ],
             "className": "group-blue"
         },
         {
-            "name": "___ OPENER",
+            "name": "FICTIONAL DETECTIVES",
             "words": [
-                "BOTTLE",
-                "CAN",
-                "DOOR",
-                "LETTER"
+                "HOLMES",
+                "POIROT",
+                "MARPLE",
+                "COLUMBO"
             ],
             "className": "group-purple"
         }
