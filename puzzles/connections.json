@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "groups": [
         {
-            "name": "PLAYING-CARD RANKS",
+            "name": "WORDS THAT CAN FOLLOW SNOW",
             "words": [
-                "ACE",
-                "JACK",
-                "KING",
-                "QUEEN"
+                "BALL",
+                "FLAKE",
+                "MAN",
+                "STORM"
             ],
             "className": "group-yellow"
         },
         {
             "name": "THINGS YOU CAN CRACK",
             "words": [
-                "JOKE",
-                "EGG",
                 "CODE",
-                "SAFE"
+                "EGG",
+                "JOKE",
+                "SCREEN"
             ],
             "className": "group-green"
         },
         {
-            "name": "WORDS FORMED WITH UNDER",
+            "name": "WORDS THAT CAN PRECEDE BOARD",
             "words": [
-                "MINE",
-                "STAND",
-                "WEAR",
-                "SCORE"
+                "DASH",
+                "BILL",
+                "SURF",
+                "KEY"
             ],
             "className": "group-blue"
         },
         {
-            "name": "FICTIONAL DETECTIVES",
+            "name": "TYPES OF CAKE",
             "words": [
-                "HOLMES",
-                "POIROT",
-                "MARPLE",
-                "COLUMBO"
+                "CHEESE",
+                "CUP",
+                "POUND",
+                "SHORT"
             ],
             "className": "group-purple"
         }
