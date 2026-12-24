@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "groups": [
         {
-            "name": "WORDS THAT CAN FOLLOW SNOW",
+            "name": "PLANETS",
             "words": [
-                "BALL",
-                "FLAKE",
-                "MAN",
-                "STORM"
+                "MARS",
+                "VENUS",
+                "SATURN",
+                "MERCURY"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "THINGS YOU CAN CRACK",
+            "name": "KEYBOARD KEYS",
             "words": [
-                "CODE",
-                "EGG",
-                "JOKE",
-                "SCREEN"
+                "ENTER",
+                "SHIFT",
+                "SPACE",
+                "CONTROL"
             ],
             "className": "group-green"
         },
         {
-            "name": "WORDS THAT CAN PRECEDE BOARD",
+            "name": "DANCE STYLES",
             "words": [
-                "DASH",
-                "BILL",
-                "SURF",
-                "KEY"
+                "WALTZ",
+                "TANGO",
+                "SALSA",
+                "SWING"
             ],
             "className": "group-blue"
         },
         {
-            "name": "TYPES OF CAKE",
+            "name": "WORDS THAT FOLLOW CANDY",
             "words": [
-                "CHEESE",
-                "CUP",
-                "POUND",
-                "SHORT"
+                "BAR",
+                "CANE",
+                "CORN",
+                "FLOSS"
             ],
             "className": "group-purple"
         }
