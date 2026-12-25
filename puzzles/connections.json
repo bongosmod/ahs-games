@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "groups": [
         {
-            "name": "PLANETS",
+            "name": "BOWLING TERMS",
             "words": [
-                "MARS",
-                "VENUS",
-                "SATURN",
-                "MERCURY"
+                "ALLEY",
+                "LANE",
+                "SPARE",
+                "TURKEY"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "KEYBOARD KEYS",
+            "name": "KINDS OF BERRY",
             "words": [
-                "ENTER",
-                "SHIFT",
-                "SPACE",
-                "CONTROL"
+                "STRAWBERRY",
+                "BLUEBERRY",
+                "BLACKBERRY",
+                "GOOSEBERRY"
             ],
             "className": "group-green"
         },
         {
-            "name": "DANCE STYLES",
+            "name": "CAN FOLLOW STAR",
             "words": [
-                "WALTZ",
-                "TANGO",
-                "SALSA",
-                "SWING"
+                "FISH",
+                "LIGHT",
+                "DUST",
+                "BOARD"
             ],
             "className": "group-blue"
         },
         {
-            "name": "WORDS THAT FOLLOW CANDY",
+            "name": "WORDS WITH A SILENT FIRST LETTER",
             "words": [
-                "BAR",
-                "CANE",
-                "CORN",
-                "FLOSS"
+                "KNIFE",
+                "PSALM",
+                "GNOME",
+                "WRIST"
             ],
             "className": "group-purple"
         }
