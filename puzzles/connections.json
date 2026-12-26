@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "groups": [
         {
-            "name": "BOWLING TERMS",
+            "name": "CAN FOLLOW BOARD",
             "words": [
-                "ALLEY",
-                "LANE",
-                "SPARE",
-                "TURKEY"
+                "CHESS",
+                "SURF",
+                "SKATE",
+                "IRONING"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "KINDS OF BERRY",
+            "name": "CAN FOLLOW UNDER",
             "words": [
-                "STRAWBERRY",
-                "BLUEBERRY",
-                "BLACKBERRY",
-                "GOOSEBERRY"
+                "DOG",
+                "GROUND",
+                "WEAR",
+                "ESTIMATE"
             ],
             "className": "group-green"
         },
         {
-            "name": "CAN FOLLOW STAR",
+            "name": "CAN FOLLOW GRAND",
             "words": [
-                "FISH",
-                "LIGHT",
-                "DUST",
-                "BOARD"
+                "CANYON",
+                "PIANO",
+                "SLAM",
+                "PRIX"
             ],
             "className": "group-blue"
         },
         {
-            "name": "WORDS WITH A SILENT FIRST LETTER",
+            "name": "TYPES OF DANCE",
             "words": [
-                "KNIFE",
-                "PSALM",
-                "GNOME",
-                "WRIST"
+                "TANGO",
+                "SALSA",
+                "SWING",
+                "FOXTROT"
             ],
             "className": "group-purple"
         }
