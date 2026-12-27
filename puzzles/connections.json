@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "groups": [
         {
-            "name": "CAN FOLLOW BOARD",
+            "name": "THINGS YOU CAN CATCH",
             "words": [
-                "CHESS",
-                "SURF",
-                "SKATE",
-                "IRONING"
+                "COLD",
+                "BREAK",
+                "WAVE",
+                "THIEF"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "CAN FOLLOW UNDER",
+            "name": "CAN FOLLOW COLD",
             "words": [
-                "DOG",
-                "GROUND",
-                "WEAR",
-                "ESTIMATE"
+                "SHOULDER",
+                "SNAP",
+                "FRONT",
+                "TURKEY"
             ],
             "className": "group-green"
         },
         {
-            "name": "CAN FOLLOW GRAND",
+            "name": "___ BERRY",
             "words": [
-                "CANYON",
-                "PIANO",
-                "SLAM",
-                "PRIX"
+                "STRAW",
+                "BLUE",
+                "BLACK",
+                "GOOSE"
             ],
             "className": "group-blue"
         },
         {
-            "name": "TYPES OF DANCE",
+            "name": "SILENT FIRST LETTER",
             "words": [
-                "TANGO",
-                "SALSA",
-                "SWING",
-                "FOXTROT"
+                "KNEE",
+                "KNIFE",
+                "PSALM",
+                "WRITE"
             ],
             "className": "group-purple"
         }
