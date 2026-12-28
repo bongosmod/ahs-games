@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "groups": [
         {
-            "name": "THINGS YOU CAN CATCH",
+            "name": "Can Precede BOARD",
             "words": [
-                "COLD",
-                "BREAK",
-                "WAVE",
-                "THIEF"
+                "CHALK",
+                "DASH",
+                "KEY",
+                "SCORE"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "CAN FOLLOW COLD",
+            "name": "Types of HATS",
             "words": [
-                "SHOULDER",
-                "SNAP",
-                "FRONT",
-                "TURKEY"
+                "BOWLER",
+                "FEDORA",
+                "PANAMA",
+                "TOP"
             ],
             "className": "group-green"
         },
         {
-            "name": "___ BERRY",
+            "name": "Can Follow FIRE",
             "words": [
-                "STRAW",
-                "BLUE",
-                "BLACK",
-                "GOOSE"
+                "ALARM",
+                "FIGHTER",
+                "FLY",
+                "PLACE"
             ],
             "className": "group-blue"
         },
         {
-            "name": "SILENT FIRST LETTER",
+            "name": "Words with a Silent First Letter",
             "words": [
+                "GNOME",
                 "KNEE",
                 "KNIFE",
-                "PSALM",
-                "WRITE"
+                "WRIST"
             ],
             "className": "group-purple"
         }
