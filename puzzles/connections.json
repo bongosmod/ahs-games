@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "groups": [
         {
             "name": "Can Precede BOARD",
             "words": [
-                "CHALK",
-                "DASH",
-                "KEY",
-                "SCORE"
+                "CHESS",
+                "SURF",
+                "CUTTING",
+                "BULLETIN"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "Types of HATS",
+            "name": "Types of HAT",
             "words": [
                 "BOWLER",
-                "FEDORA",
-                "PANAMA",
-                "TOP"
+                "BUCKET",
+                "COWBOY",
+                "DERBY"
             ],
             "className": "group-green"
         },
         {
-            "name": "Can Follow FIRE",
+            "name": "TENNIS TERMS",
             "words": [
-                "ALARM",
-                "FIGHTER",
-                "FLY",
-                "PLACE"
+                "LOVE",
+                "DEUCE",
+                "ADVANTAGE",
+                "LET"
             ],
             "className": "group-blue"
         },
         {
-            "name": "Words with a Silent First Letter",
+            "name": "Can Follow UNDER",
             "words": [
-                "GNOME",
-                "KNEE",
-                "KNIFE",
-                "WRIST"
+                "COVER",
+                "GROUND",
+                "STAND",
+                "SCORE"
             ],
             "className": "group-purple"
         }
