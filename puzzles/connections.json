@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "groups": [
         {
-            "name": "Can Precede BOARD",
+            "name": "CAN PRECEDE BOARD",
             "words": [
-                "CHESS",
-                "SURF",
-                "CUTTING",
-                "BULLETIN"
+                "CHALK",
+                "DASH",
+                "SKATE",
+                "SURF"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "Types of HAT",
+            "name": "FIRE-STARTING MATERIALS",
             "words": [
-                "BOWLER",
-                "BUCKET",
-                "COWBOY",
-                "DERBY"
+                "FLINT",
+                "MATCH",
+                "TINDER",
+                "KINDLING"
             ],
             "className": "group-green"
         },
         {
-            "name": "TENNIS TERMS",
+            "name": "CAN FOLLOW GRAND",
             "words": [
-                "LOVE",
-                "DEUCE",
-                "ADVANTAGE",
-                "LET"
+                "PIANO",
+                "CANYON",
+                "SLAM",
+                "JURY"
             ],
             "className": "group-blue"
         },
         {
-            "name": "Can Follow UNDER",
+            "name": "CAN FOLLOW UNDER",
             "words": [
-                "COVER",
                 "GROUND",
-                "STAND",
-                "SCORE"
+                "WEAR",
+                "LINE",
+                "STAND"
             ],
             "className": "group-purple"
         }
