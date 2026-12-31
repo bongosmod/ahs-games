@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "groups": [
         {
-            "name": "CAN PRECEDE BOARD",
+            "name": "CAN FOLLOW PAPER",
             "words": [
-                "CHALK",
-                "DASH",
-                "SKATE",
-                "SURF"
+                "CLIP",
+                "PLANE",
+                "CUT",
+                "TIGER"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "FIRE-STARTING MATERIALS",
+            "name": "BOARD GAMES",
             "words": [
-                "FLINT",
-                "MATCH",
-                "TINDER",
-                "KINDLING"
+                "CLUE",
+                "RISK",
+                "SORRY",
+                "LIFE"
             ],
             "className": "group-green"
         },
         {
-            "name": "CAN FOLLOW GRAND",
+            "name": "CAN FOLLOW UNDER",
             "words": [
-                "PIANO",
-                "CANYON",
-                "SLAM",
-                "JURY"
+                "STAND",
+                "GROUND",
+                "LINE",
+                "TAKE"
             ],
             "className": "group-blue"
         },
         {
-            "name": "CAN FOLLOW UNDER",
+            "name": "CAN FOLLOW JACK",
             "words": [
-                "GROUND",
-                "WEAR",
-                "LINE",
-                "STAND"
+                "BLACK",
+                "KNIFE",
+                "POT",
+                "RABBIT"
             ],
             "className": "group-purple"
         }
