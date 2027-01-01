@@ -1,23 +1,23 @@
 {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "groups": [
         {
-            "name": "CAN FOLLOW PAPER",
+            "name": "CAN PRECEDE BOARD",
             "words": [
-                "CLIP",
-                "PLANE",
-                "CUT",
-                "TIGER"
+                "CHESS",
+                "DASH",
+                "SKATE",
+                "CLIP"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "BOARD GAMES",
+            "name": "COURTROOM ROLES",
             "words": [
-                "CLUE",
-                "RISK",
-                "SORRY",
-                "LIFE"
+                "JUDGE",
+                "JURY",
+                "WITNESS",
+                "BAILIFF"
             ],
             "className": "group-green"
         },
@@ -25,19 +25,19 @@
             "name": "CAN FOLLOW UNDER",
             "words": [
                 "STAND",
-                "GROUND",
+                "WORLD",
                 "LINE",
-                "TAKE"
+                "COVER"
             ],
             "className": "group-blue"
         },
         {
-            "name": "CAN FOLLOW JACK",
+            "name": "BECOME A NEW WORD WHEN FIRST LETTER IS REMOVED",
             "words": [
-                "BLACK",
-                "KNIFE",
-                "POT",
-                "RABBIT"
+                "PLANE",
+                "CRATE",
+                "SMILE",
+                "STONE"
             ],
             "className": "group-purple"
         }
