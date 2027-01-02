@@ -1,43 +1,43 @@
 {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "groups": [
         {
-            "name": "CAN PRECEDE BOARD",
+            "name": "Can Precede \"PROOF\"",
             "words": [
-                "CHESS",
-                "DASH",
-                "SKATE",
-                "CLIP"
+                "FIRE",
+                "WATER",
+                "FOOL",
+                "BULLET"
             ],
             "className": "group-yellow"
         },
         {
-            "name": "COURTROOM ROLES",
+            "name": "Can Precede \"HOUSE\"",
             "words": [
-                "JUDGE",
-                "JURY",
-                "WITNESS",
-                "BAILIFF"
+                "LIGHT",
+                "TREE",
+                "COURT",
+                "WARE"
             ],
             "className": "group-green"
         },
         {
-            "name": "CAN FOLLOW UNDER",
+            "name": "Can Precede \"BOARD\"",
             "words": [
-                "STAND",
-                "WORLD",
-                "LINE",
-                "COVER"
+                "DASH",
+                "SKATE",
+                "SURF",
+                "CUTTING"
             ],
             "className": "group-blue"
         },
         {
-            "name": "BECOME A NEW WORD WHEN FIRST LETTER IS REMOVED",
+            "name": "Can Precede \"BALL\"",
             "words": [
-                "PLANE",
-                "CRATE",
-                "SMILE",
-                "STONE"
+                "SNOW",
+                "EYE",
+                "MEAT",
+                "PIN"
             ],
             "className": "group-purple"
         }
